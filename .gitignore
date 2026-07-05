@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Generated CFR blueprint (large, regenerate via train/) and training shards
+bots/cfrbot/data/
+*.pkl
+cfr_blueprint*.json
+/tmp/
+
+# Local benchmark output
+*_gate_*.txt
